@@ -249,6 +249,7 @@ Finished films whose entire pipeline was driven by a text model writing code. Cl
 | [kar-plain](https://github.com/Burntgogi/kar-plain) | 42 | HTML | Active | 2026-10-05 | Compact Codex/Claude skill (Korean/English) that explains topics in four formats — prose, diagrams, web pages and video. Inspired by Karpathy. | — |
 | [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) | 35 | Python | Active | 2026-10-04 | 12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片，导出抖音/TikTok Shop/视频号格式。 | — |
 | [mortiflix-oss](https://github.com/GTKottman/mortiflix-oss) | 242 | JavaScript | Active | 2026-10-05 | A motion design studio on your own machine: Claude builds the video step by step, you approve each stage. | — |
+| [Launchry Product Demo Film](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/562c508093b535804fa30d75c0f8e01d63c8e3ce/skills/launchry-cold-start) | 2 | HTML | Active | 2026-11-26 | Codex and Claude Code skill for a single-feature demo film, with an editable HTML starter and OpenFilm export. | [▶](https://launchry.dev/skills/launchry-cold-start) |
 
 ## Video Skills: Short Drama, Story & Recap
 
