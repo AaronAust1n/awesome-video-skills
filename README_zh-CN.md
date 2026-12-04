@@ -249,6 +249,7 @@
 | [kar-plain](https://github.com/Burntgogi/kar-plain) | 42 | HTML | Active | 2026-10-05 | 紧凑的 Codex/Claude skill（韩/英）：用文章、图解、网页、视频四种格式讲解主题，Karpathy 推文启发。 | — |
 | [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) | 35 | Python | Active | 2026-10-04 | 12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片，导出抖音/TikTok Shop/视频号格式。 | — |
 | [mortiflix-oss](https://github.com/GTKottman/mortiflix-oss) | 242 | JavaScript | Active | 2026-10-05 | 本机的动效设计工作室：Claude 逐步制作视频，每个阶段由你审批。 | — |
+| [Launchry Product Demo Film](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/562c508093b535804fa30d75c0f8e01d63c8e3ce/skills/launchry-cold-start) | 2 | HTML | Active | 2026-11-26 | 给 Codex 和 Claude Code 用的单功能演示短片技能，提供可编辑 HTML 工程，可用 OpenFilm 导出。 | [▶](https://launchry.dev/skills/launchry-cold-start) |
 
 ## 视频技能：短剧、故事与 Recap
 
