@@ -8,7 +8,7 @@
 
 [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
-**数据快照：2026-10-07** · Stars 数据来自当日 GitHub API（`54.3k` = 54,300 星）· **479 个 GitHub 仓库 + X 社区动态**
+**数据快照：2026-10-07** · Stars 数据来自当日 GitHub API（`54.3k` = 54,300 星）· **480 个 GitHub 仓库 + X 社区动态**
 
 ---
 
@@ -19,7 +19,7 @@
 - [AI 视频编辑 Agent](#ai-视频编辑-agent) (36)
 - [Agentic 生产系统与短视频流水线](#agentic-生产系统与短视频流水线) (28)
 - [MCP 与控制层](#mcp-与控制层) (13)
-- [视频技能：产品影片、宣传片与解说视频](#视频技能产品影片宣传片与解说视频) (45)
+- [视频技能：产品影片、宣传片与解说视频](#视频技能产品影片宣传片与解说视频) (46)
 - [视频技能：短剧、故事与 Recap](#视频技能短剧故事与-recap) (9)
 - [manim 与数学教育视频](#manim-与数学教育视频) (19)
 - [建模案例与技能](#建模案例与技能) (16)
@@ -249,6 +249,7 @@
 | [kar-plain](https://github.com/Burntgogi/kar-plain) | 42 | HTML | Active | 2026-10-05 | 紧凑的 Codex/Claude skill（韩/英）：用文章、图解、网页、视频四种格式讲解主题，Karpathy 推文启发。 | — |
 | [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) | 35 | Python | Active | 2026-10-04 | 12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片，导出抖音/TikTok Shop/视频号格式。 | — |
 | [mortiflix-oss](https://github.com/GTKottman/mortiflix-oss) | 242 | JavaScript | Active | 2026-10-05 | 本机的动效设计工作室：Claude 逐步制作视频，每个阶段由你审批。 | — |
+| [apple-like-demo](https://github.com/ParthJadhav/apple-like-demo) | 1 | TypeScript | Active | 2026-09-20 | 使用 Diffusion Studio 制作产品发布视频的智能体技能，采用实际应用截图、图标和代码生成的配乐。 | [▶](https://github.com/ParthJadhav/apple-like-demo/releases/download/v0.1.0/warden-promo.mp4) |
 
 ## 视频技能：短剧、故事与 Recap
 

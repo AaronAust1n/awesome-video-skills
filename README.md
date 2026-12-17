@@ -8,7 +8,7 @@
 
 [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
-**Data snapshot: 2026-10-07** · Star counts from the GitHub API on that date (`54.3k` = 54,300 stars). · **479 GitHub repos + X community signals**
+**Data snapshot: 2026-10-07** · Star counts from the GitHub API on that date (`54.3k` = 54,300 stars). · **480 GitHub repos + X community signals**
 
 ---
 
@@ -19,7 +19,7 @@
 - [AI Video Editing Agents](#ai-video-editing-agents) (36)
 - [Agentic Production Systems & Short-Video Pipelines](#agentic-production-systems--short-video-pipelines) (28)
 - [MCP & Control Layers](#mcp--control-layers) (13)
-- [Video Skills: Product Films, Promos & Explainers](#video-skills-product-films-promos--explainers) (45)
+- [Video Skills: Product Films, Promos & Explainers](#video-skills-product-films-promos--explainers) (46)
 - [Video Skills: Short Drama, Story & Recap](#video-skills-short-drama-story--recap) (9)
 - [manim & Math-Education Videos](#manim--math-education-videos) (19)
 - [Modeling Cases & Skills](#modeling-cases--skills) (16)
@@ -249,6 +249,7 @@ Finished films whose entire pipeline was driven by a text model writing code. Cl
 | [kar-plain](https://github.com/Burntgogi/kar-plain) | 42 | HTML | Active | 2026-10-05 | Compact Codex/Claude skill (Korean/English) that explains topics in four formats — prose, diagrams, web pages and video. Inspired by Karpathy. | — |
 | [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) | 35 | Python | Active | 2026-10-04 | 12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片，导出抖音/TikTok Shop/视频号格式。 | — |
 | [mortiflix-oss](https://github.com/GTKottman/mortiflix-oss) | 242 | JavaScript | Active | 2026-10-05 | A motion design studio on your own machine: Claude builds the video step by step, you approve each stage. | — |
+| [apple-like-demo](https://github.com/ParthJadhav/apple-like-demo) | 1 | TypeScript | Active | 2026-09-20 | Diffusion Studio skill that turns app screenshots and icons into product launch videos with music composed in code. | [▶](https://github.com/ParthJadhav/apple-like-demo/releases/download/v0.1.0/warden-promo.mp4) |
 
 ## Video Skills: Short Drama, Story & Recap
 
