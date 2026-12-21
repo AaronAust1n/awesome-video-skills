@@ -574,6 +574,7 @@ Finished films whose entire pipeline was driven by a text model writing code. Cl
 | [vargHQ/sdk](https://github.com/vargHQ/sdk) | 340 | — | — | — | "JSX for videos": one TypeScript API for Kling, Flux, ElevenLabs, Sora, Veed. | — |
 | [MiniMax-MCP](https://github.com/MiniMax-AI/MiniMax-MCP) | 1.6k | — | — | — | Official MiniMax MCP server: TTS, image, video generation APIs. | — |
 | [minimax-h3-cli](https://github.com/harlowprewitt7/minimax-h3-cli) | 30 | — | Active | 2026-10-04 | MiniMax H3 CLI and video skill guide: installation, model configuration, prompt workflows. | — |
+| [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) | 1 | Python | Active | 2026-12-15 | MCP server for narrated video drafts, with task lookup and edits or extensions referencing a prior production through the metered Ace Data Cloud API. | — |
 
 ## Adjacent
 

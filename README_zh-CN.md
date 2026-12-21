@@ -574,6 +574,7 @@
 | [vargHQ/sdk](https://github.com/vargHQ/sdk) | 340 | — | — | — | "视频的 JSX"：一个 TypeScript API 调度 Kling、Flux、ElevenLabs、Sora。 | — |
 | [MiniMax-MCP](https://github.com/MiniMax-AI/MiniMax-MCP) | 1.6k | — | — | — | MiniMax 官方 MCP server：TTS、图像、视频生成 API。 | — |
 | [minimax-h3-cli](https://github.com/harlowprewitt7/minimax-h3-cli) | 30 | — | Active | 2026-10-04 | MiniMax H3 CLI 与视频 skill 指南：安装、模型配置、提示词工作流。 | — |
+| [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) | 1 | Python | Active | 2026-12-15 | 通过 Ace Data Cloud 的按量 API 制作带旁白和字幕的视频草稿，并可查回任务、引用原任务编辑或续写。 | — |
 
 ## 相关
 
